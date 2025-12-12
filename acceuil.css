@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background-image: url("ressources/freepik__talk__49162.png" );
+}
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    padding: 10px 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+nav {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    margin-top: auto;
+}
+
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+.nav-login {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.nav-login:hover {
+    color: #fff;
+    background: rgba(0,0,0,0.3);
+    border-color: #fff;
+}
+
+
+.login-btn{
+    width: 100%;
+    padding: 15px;
+    border-radius: 25px;
+    outline: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.5s;
+}
+.login-btn:hover{
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+    color: #fff;
+    background-image: linear-gradient(60deg, #696464, #000000); 
+    border-radius: 30px;
+    border-top-right-radius: 0;
+    font-size: 17px;
+    transition: 0.5s;
+}
+
+.content {
+    margin-top: 10%;
+    max-width: 600px;
+}
+
+.content h1 {
+    font-size: 70px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 20px;
+    color: #fff;
+    margin: 10px 0 30px;
+    animation-delay: 0.5s;
+}
+
+.content .btn {
+    font-size: 16px;
+    animation-delay: 1s;
+}
+
+.btn:hover {
+    border-top-right-radius: 30px;
+}
+
+.feature-img {
+    position: absolute;
+    bottom: 0;
+    right: 15%;
+    width: 530px;
+}
+
+.feature-img.anim {
+    animation-delay: 1.5s;
+}
+
+@keyframes moveup {
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.anim{
+    opacity: 0;
+    animation: moveup 0.5s linear forwards;
+    transform: translate(30px);
+}
